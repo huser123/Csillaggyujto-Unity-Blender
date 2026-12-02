@@ -1,0 +1,16 @@
+# Unity által újragenerált mappák és fájlok
+Unity/[Ll]ibrary/
+Unity/[Tt]emp/
+Unity/[Ll]ogs/
+Unity/[Oo]bj/
+Unity/[Bb]uild/
+Unity/UserSettings/
+Unity/Data/
+Unity/.vscode/
+Unity/.vs/
+*.csproj
+*.sln
+*.slnx
+# Blender mentési másolatok, Python-gyorsítótár
+*.blend1
+__pycache__/
